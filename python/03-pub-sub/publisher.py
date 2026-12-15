@@ -1,3 +1,5 @@
+# To run in terminal:- python publisher.py "Order #201 placed"
+
 import sys
 import pika
 

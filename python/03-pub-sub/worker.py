@@ -1,3 +1,5 @@
+# To run in terminal:- python worker.py email , python worker.py sms, python worker.py analytics
+
 import sys
 import pika
 
