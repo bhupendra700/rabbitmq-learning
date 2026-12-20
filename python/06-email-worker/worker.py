@@ -1,3 +1,7 @@
+# run:- python worker.py
+
+# check in terminal:- Invoke-RestMethod -Method Post -Uri http://localhost:3000/orders -ContentType "application/json" -Body '{"email":"a@b.com","item":"Pen","amount":50}'
+
 import json
 import time
 import pika

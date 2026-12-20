@@ -1,3 +1,7 @@
+// run:- node server.js
+
+// check in terminal:- Invoke-RestMethod -Method Post -Uri http://localhost:3000/orders -ContentType "application/json" -Body '{"email":"a@b.com","item":"Pen","amount":50}'
+
 const express = require('express');
 const amqp = require('amqplib');
 
