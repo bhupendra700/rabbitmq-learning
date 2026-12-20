@@ -14,7 +14,7 @@ A hands-on learning repository for RabbitMQ, with practical examples in both Nod
 - [X] Stage 2: Setup (Docker and Management UI)
 - [X] Stage 3: Hello World (Node.js and Python)
 - [X] Stage 4: Core patterns (work queues, acknowledgements, exchange types, pub/sub)
-- [ ] Stage 5: Framework integration (Express and FastAPI)
+- [X] Stage 5: Framework integration (Express and FastAPI)
 - [ ] Stage 6: Production concerns (retries, dead letter queues, reconnection)
 
 ## Getting Started
