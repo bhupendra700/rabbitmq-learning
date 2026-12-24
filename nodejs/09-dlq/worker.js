@@ -1,3 +1,9 @@
+// Run order:
+//   1. node setup.js            (ek baar, queues + DLQ banata hai)
+//   2. node worker.js           (Terminal 1)
+//   3. node send.js "fail job"  (Terminal 2)
+//   4. node dlq_reader.js       (dead messages dekhne ke liye)
+
 const amqp = require('amqplib');
 
 async function main() {

@@ -1,3 +1,5 @@
+// Usage: node send.js "normal job"   ya   node send.js "fail this job"
+
 const amqp = require('amqplib')
 
 async function main() {

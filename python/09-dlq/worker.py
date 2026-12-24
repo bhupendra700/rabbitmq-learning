@@ -1,3 +1,9 @@
+# Run order:
+#   1. python setup.py            (ek baar, queues + DLQ banata hai)
+#   2. python worker.py           (Terminal 1, venv activate karke)
+#   3. python send.py "fail job"  (Terminal 2)
+#   4. python dlq_reader.py       (dead messages dekhne ke liye)
+
 import pika
 
 connection = pika.BlockingConnection(pika.ConnectionParameters("localhost"))

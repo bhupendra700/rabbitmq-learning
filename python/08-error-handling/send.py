@@ -1,3 +1,5 @@
+# Usage: python send.py "normal job"   ya   python send.py "fail this job"
+
 import sys
 import pika
 

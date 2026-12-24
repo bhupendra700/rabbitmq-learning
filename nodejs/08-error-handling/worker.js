@@ -1,3 +1,12 @@
+// Run order (nodejs/08-error-handling):
+//   1. node worker.js requeue      (Terminal 1: fail hone pe message wapas queue mai)
+//      node worker.js drop         (ya: fail hone pe message delete)
+//   2. node send.js "normal job"   (Terminal 2: process hoga, ack)
+//   3. node send.js "fail this job" (Terminal 2: poison message, text mai "fail" hona chahiye)
+//
+// Note: ek queue (jobs_queue) pe ek hi worker chalana.
+// Experiment 2 ke baad UI mai jobs_queue ko Purge kar dena (requeue mode ka message atka rehta hai).
+
 const amqp = require('amqplib');
 
 async function main() {

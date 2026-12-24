@@ -1,3 +1,12 @@
+# Run order (python/08-error-handling, venv activate karke):
+#   1. python worker.py requeue       (Terminal 1: fail hone pe message wapas queue mai)
+#      python worker.py drop          (ya: fail hone pe message delete)
+#   2. python send.py "normal job"    (Terminal 2: process hoga, ack)
+#   3. python send.py "fail this job" (Terminal 2: poison message, text mai "fail" hona chahiye)
+#
+# Note: ek queue (jobs_queue) pe ek hi worker chalana.
+# Experiment 2 ke baad UI mai jobs_queue ko Purge kar dena (requeue mode ka message atka rehta hai).
+
 import sys
 import time
 import pika
